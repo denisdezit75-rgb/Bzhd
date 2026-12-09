@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ОБЖ: основы безопасности жизнедеятельности</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Golos+Text:wght@400;600&display=swap">
+<style>
+:root{--bg:#F3F5F4;--ink:#14222E;--mute:#52606B;--card:#FFFFFF;--line:#D3DAD7;--red:#D93A12;--yel:#F5B700;--grn:#17784F;--on-red:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10191F;--ink:#EAF0EE;--mute:#9AA9B2;--card:#192630;--line:#2B3B46;--red:#FF6A3D;--grn:#3CC48B}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Golos Text',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Unbounded','Arial Black',system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);overflow-x:auto;white-space:nowrap;padding:10px 16px;display:flex;gap:6px}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:6px 12px;border-radius:99px;flex:none}
+nav a:hover,nav a:focus-visible{background:var(--yel);color:#14222E;outline:none}
+.stripe{height:18px;background:repeating-linear-gradient(-45deg,var(--yel) 0 18px,#14222E 18px 36px)}
+header.hero{padding:44px 20px 36px;max-width:960px;margin:0 auto}
+.hero .big{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(96px,30vw,220px);line-height:.9;color:var(--red);letter-spacing:-.04em;margin:0}
+.hero h1{font-size:clamp(24px,5.5vw,44px);font-weight:800;margin-top:14px;max-width:18ch}
+.hero p{max-width:56ch;color:var(--mute);margin:16px 0 0}
+.btn{display:inline-block;margin-top:22px;background:var(--red);color:var(--on-red);font-weight:600;padding:14px 22px;border-radius:10px;text-decoration:none}
+.btn:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+section{max-width:960px;margin:0 auto;padding:44px 20px}
+section>h2{font-size:clamp(22px,4.5vw,34px);font-weight:800;margin-bottom:8px}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 24px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.num{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:16px}
+.num b{font-family:'Unbounded',sans-serif;font-size:40px;display:block;line-height:1}
+.num.r b{color:var(--red)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font:inherit;font-weight:600;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:9px 16px;border-radius:99px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.panel{background:var(--card);border-left:8px solid var(--yel);border-radius:6px;padding:20px 22px}
+.panel[hidden]{display:none}
+.panel h3{font-size:20px;margin-bottom:10px}
+.panel ul{margin:0;padding-left:20px}
+.panel li{margin:6px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.box h3{font-size:17px;margin-bottom:8px}
+.box.no{border-top:6px solid var(--red)}.box.ok{border-top:6px solid var(--grn)}
+.box ul{margin:0;padding-left:20px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;padding:14px 18px;list-style-position:inside}
+details>div{padding:0 18px 16px 18px;color:var(--mute)}
+details[open]{border-color:var(--grn)}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 18px 54px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-family:'Unbounded',sans-serif;display:grid;place-items:center;font-size:16px}
+ol.steps>li::after{content:"";position:absolute;left:18px;top:42px;bottom:4px;width:2px;background:var(--line)}
+ol.steps>li:last-child::after{display:none}
+ol.steps b{display:block}
+.note{background:var(--yel);color:#14222E;border-radius:10px;padding:14px 18px;margin-top:18px;font-weight:600}
+.quiz{background:var(--ink);color:#fff;border-radius:18px;padding:26px 22px}
+.quiz h3{font-size:19px;margin-bottom:16px}
+.opt{display:block;width:100%;text-align:left;font:inherit;color:#fff;background:transparent;border:2px solid #4B5E6B;border-radius:10px;padding:12px 14px;margin:8px 0;cursor:pointer}
+.opt:hover{border-color:var(--yel)}
+.opt.good{background:#17784F;border-color:#17784F}.opt.bad{background:#B3300F;border-color:#B3300F}
+.meta{color:#B9C6CD;font-size:15px;margin-top:12px;min-height:24px}
+.next{margin-top:14px;font:inherit;font-weight:600;background:var(--yel);color:#14222E;border:0;border-radius:10px;padding:11px 20px;cursor:pointer}
+footer{background:var(--ink);color:#fff;padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align:center}
+footer b{font-family:'Unbounded',sans-serif;font-size:18px;display:block;margin-bottom:6px}
+footer small{color:#B9C6CD}
+@media print{nav,.stripe,.btn,.quiz,.tabs{display:none}body{background:#fff;color:#000}.box,.panel,details,.num{break-inside:avoid;box-shadow:none}details>div{display:block}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Разделы">
+<a href="#intro">Введение</a><a href="#base">Основы</a><a href="#nums">Номера</a><a href="#chs">ЧС</a><a href="#mass">Катаклизмы</a><a href="#tuva">Тыва</a><a href="#fire">Пожар</a><a href="#med">Первая помощь</a><a href="#net">Интернет</a><a href="#card">Памятка</a><a href="#quiz">Тест</a><a href="#src">Источники</a>
+</nav>
+<div class="stripe"></div>
+<header class="hero">
+<p class="big">112</p>
+<h1>Основы безопасности жизнедеятельности</h1>
+<p>Короткий курс о том, как не попасть в беду и что делать, если она уже рядом: от номеров экстренных служб до первой помощи и безопасности в сети.</p>
+<a class="btn" href="#quiz">Проверить себя</a>
+<p><b>Выполнил:</b> Дежит Денис Мартович</p>
+</header>
+<div class="stripe"></div>
+
+<section id="intro">
+<h2>Введение</h2>
+<p class="lead">Безопасность — это не удача, а навык. Чем раньше человек знает, как вести себя в опасной ситуации, тем больше у него шансов сохранить жизнь и здоровье.</p>
+<div class="cols">
+<div class="box"><h3>Цель</h3>Изучить основные угрозы жизни и здоровью человека и правила безопасного поведения при них.</div>
+<div class="box"><h3>Задачи</h3><ul><li>рассмотреть виды чрезвычайных ситуаций</li><li>разобрать порядок действий при пожаре, катаклизмах и ядерной угрозе</li><li>изучить правила первой помощи</li><li>учесть особенности Республики Тыва</li><li>проверить знания тестом</li></ul></div>
+<div class="box"><h3>Актуальность</h3>В первые минуты ЧС спасатели ещё в пути, и результат зависит от действий людей на месте.</div>
+</div>
+</section>
+
+<section id="base">
+<h2>Основные понятия</h2>
+<p class="lead">Термины, законы и классификация, на которых строится вся система защиты населения.</p>
+<details open><summary>Термины</summary><div>
+<ul>
+<li><b>Безопасность жизнедеятельности</b> — наука о защите человека от опасностей в быту, на производстве и в чрезвычайных ситуациях.</li>
+<li><b>Опасность</b> — явление, способное причинить вред человеку, имуществу или природе.</li>
+<li><b>Риск</b> — вероятность того, что опасность принесёт вред.</li>
+<li><b>Чрезвычайная ситуация (ЧС)</b> — обстановка на территории после аварии, опасного природного явления или катастрофы, которая повлекла или может повлечь гибель людей, ущерб здоровью, потери и нарушение нормальной жизни.</li>
+<li><b>Гражданская оборона (ГО)</b> — система мер по защите населения, территорий и имущества при военных действиях и ЧС.</li>
+</ul></div></details>
+<details><summary>Законы России</summary><div>
+<ul>
+<li>ФЗ № 68-ФЗ «О защите населения и территорий от чрезвычайных ситуаций природного и техногенного характера»</li>
+<li>ФЗ № 28-ФЗ «О гражданской обороне»</li>
+<li>ФЗ № 69-ФЗ «О пожарной безопасности»</li>
+<li>ФЗ № 3-ФЗ «О радиационной безопасности населения»</li>
+<li>ФЗ № 323-ФЗ «Об основах охраны здоровья граждан в Российской Федерации» (в нём закреплена первая помощь)</li>
+</ul>
+<p>Перед сдачей работы сверьте редакции законов на официальном портале правовой информации.</p></div></details>
+<details><summary>Классификация ЧС</summary><div>
+<p><b>По источнику:</b> природные (землетрясения, наводнения, ураганы), техногенные (аварии, пожары, выбросы), биолого-социальные (эпидемии), военные и социальные.</p>
+<p><b>По масштабу:</b> локальные (в пределах объекта), муниципальные, межмуниципальные, региональные, межрегиональные и федеральные. Чем шире территория, тем выше уровень управления, который отвечает за ликвидацию последствий.</p></div></details>
+</section>
+
+<section id="nums">
+<h2>Экстренные номера</h2>
+<p class="lead">Звонить можно бесплатно, даже если на счету нет денег. Номер 112 работает по всей России и принимает любые вызовы.</p>
+<div class="nums">
+<div class="num r"><b>112</b>Единый номер вызова экстренных служб</div>
+<div class="num"><b>101</b>Пожарная охрана и спасатели</div>
+<div class="num"><b>102</b>Полиция</div>
+<div class="num"><b>103</b>Скорая медицинская помощь</div>
+<div class="num"><b>104</b>Аварийная служба газа</div>
+</div>
+<div class="note">Что сказать диспетчеру: что случилось, точный адрес, сколько пострадавших, ваше имя и номер телефона. Трубку первым не кладите.</div>
+</section>
+
+<section id="chs">
+<h2>Чрезвычайные ситуации</h2>
+<p class="lead">ЧС бывают природными, техногенными и социальными. Выберите вид, чтобы увидеть, как действовать.</p>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-p="p1">Природные</button>
+<button role="tab" aria-selected="false" data-p="p2">Техногенные</button>
+<button role="tab" aria-selected="false" data-p="p3">Оповещение</button>
+</div>
+<div class="panel" id="p1" role="tabpanel">
+<h3>Землетрясение, наводнение, ураган, лесной пожар</h3>
+<ul>
+<li><b>Землетрясение:</b> встаньте в дверной проём или под прочный стол, отойдите от окон, не пользуйтесь лифтом. Выходите на открытое место, когда толчки стихнут.</li>
+<li><b>Наводнение:</b> отключите электричество и газ, поднимитесь на верхние этажи или возвышенность, возьмите документы, воду и еду.</li>
+<li><b>Ураган:</b> закройте окна, уберите вещи с балкона, держитесь подальше от деревьев, рекламных щитов и линий электропередачи.</li>
+<li><b>Лесной пожар:</b> уходите перпендикулярно направлению ветра, дышите через мокрую ткань.</li>
+</ul>
+</div>
+<div class="panel" id="p2" role="tabpanel" hidden>
+<h3>Аварии на производстве, утечка газа, ДТП</h3>
+<ul>
+<li><b>Запах газа:</b> не включайте свет и не зажигайте огонь, откройте окна, выйдите на улицу и звоните 104 уже оттуда.</li>
+<li><b>Выброс опасных веществ:</b> закройте окна и вентиляцию, дышите через влажную повязку, двигайтесь поперёк движения облака.</li>
+<li><b>ДТП:</b> включите аварийку, выставьте знак, вызовите 112, окажите помощь пострадавшим, не двигая их без необходимости.</li>
+</ul>
+</div>
+<div class="panel" id="p3" role="tabpanel" hidden>
+<h3>Сигнал «Внимание всем!»</h3>
+<ul>
+<li>Включаются сирены и прерывистые гудки. Это значит: <b>срочно включите телевизор или радио</b> и слушайте сообщение.</li>
+<li>Выполняйте указания властей, не распространяйте слухи, помогайте соседям.</li>
+<li>Держите дома «тревожный чемоданчик»: документы, аптечка, вода, фонарь, радио, зарядка, тёплая одежда.</li>
+</ul>
+</div>
+</section>
+
+<section id="mass">
+<h2>Массовые катаклизмы</h2>
+<p class="lead">Когда беда касается тысяч людей, помощь приходит не сразу. Главное правило: слушать официальные сообщения, действовать спокойно и рассчитывать в первые часы на себя.</p>
+<h3 style="font-size:18px;margin:0 0 14px">Общий порядок для любой катастрофы</h3>
+<ol class="steps">
+<li><b>Получите информацию</b>Включите радио или ТВ, откройте официальные каналы МЧС и администрации. Слухам из чатов не верьте.</li>
+<li><b>Уйдите в укрытие или эвакуируйтесь</b>Что именно выбрать, зависит от угрозы, а не от вашего желания переждать дома.</li>
+<li><b>Используйте запас</b>Вода, еда, лекарства, документы, фонарь, зарядка. Хватит рассчитывать на 72 часа.</li>
+<li><b>Сообщите близким</b>Короткое SMS надёжнее звонка: сети перегружаются. Экономьте заряд телефона.</li>
+<li><b>Выполняйте указания спасателей</b>Не возвращайтесь в опасную зону, пока не объявлен отбой.</li>
+</ol>
+<h3 style="font-size:18px;margin:26px 0 8px">По видам угроз</h3>
+<details open><summary>Ядерная угроза и радиация</summary><div>
+<p><b>При сигнале «Внимание всем!»:</b> немедленно в защитное сооружение: убежище, подвал, метро, паркинг. Если их нет, выберите внутреннюю комнату без окон в центре здания, лучше на нижних этажах. Закройте окна, двери, вентиляцию, заклейте щели.</p>
+<p><b>Если вы увидели вспышку:</b> не смотрите на неё, сразу отвернитесь, укройтесь за любым прочным предметом или лягте на землю ногами к вспышке, закрыв голову руками. Ударная волна приходит через секунды: оставайтесь в укрытии, пока она не пройдёт.</p>
+<p><b>Следующие сутки:</b> радиоактивные осадки опаснее всего в первые часы и дни, потом уровень быстро падает. Оставайтесь в помещении и выходите только по сообщению властей. Не пейте воду из открытых источников и не ешьте продукты, оставленные на улице.</p>
+<p><b>Если вы были на улице:</b> снимите верхнюю одежду и обувь у порога, уберите в пакет, примите душ с мылом, промойте глаза и нос. Не трите кожу жёстко, чтобы не повредить её.</p>
+<p><b>Йод:</b> препараты йодистого калия принимают только по команде властей и в правильной дозе. Спиртовой раствор йода пить нельзя, это опасно для жизни.</p></div></details>
+<details><summary>Шторм, ураган, смерч</summary><div>
+<p>Закройте окна, уберите вещи с балкона, запаситесь водой и зарядкой. Держитесь подальше от окон, деревьев, рекламных конструкций и проводов.</p>
+<p><b>Смерч:</b> спускайтесь в подвал или в внутреннюю комнату без окон, лягте и закройте голову. В машине не пытайтесь обогнать смерч: бросьте её, найдите овраг или канаву, лягте и прикройте голову.</p>
+<p><b>Гроза:</b> не прячьтесь под одиночным деревом, уйдите с воды и открытых мест, отключите приборы от розеток.</p></div></details>
+<details><summary>Наводнение и паводок</summary><div>
+<p>Следите за прогнозом уровня воды. При сигнале эвакуации уходите сразу: отключите электричество и газ, возьмите документы, воду и лекарства, закройте окна и двери.</p>
+<p>Не заходите в поток: уже 15 см быстрой воды могут сбить человека с ног, а 30 см способны унести автомобиль. Не пользуйтесь водой из-под крана, пока её не проверят. Если вода застала в доме, поднимитесь на верхний этаж или крышу и подавайте сигнал яркой тканью или фонарём.</p></div></details>
+<details><summary>Цунами</summary><div>
+<p>Признаки: сильное землетрясение у побережья, быстрый отлив моря, нарастающий гул. Не ждите официального сигнала: сразу уходите от берега как можно выше и дальше, пешком. Цунами идёт серией волн, и вторая может быть сильнее первой. Возвращайтесь только после отбоя.</p></div></details>
+<details><summary>Сильное землетрясение: что после толчков</summary><div>
+<p>Выходите на открытое место подальше от зданий и проводов. Ждите повторных толчков. Не включайте свет и огонь, пока не убедились, что нет утечки газа. Не заходите в повреждённые здания. Если завалило, не кричите без нужды: стучите по трубе или металлу, берегите силы.</p></div></details>
+<details><summary>Сильный мороз, метель, снегопад</summary><div>
+<p>Не выезжайте в дальнюю дорогу при штормовом предупреждении. Если застряли в машине, оставайтесь в ней и подавайте сигналы. Двигатель включайте ненадолго, чтобы согреться, и обязательно расчищайте выхлопную трубу от снега: иначе в салон попадёт угарный газ. Одевайтесь слоями, не пейте алкоголь для согрева, следите за обморожением пальцев, носа и ушей.</p></div></details>
+<details><summary>Эпидемия и пандемия</summary><div>
+<p>Мойте руки с мылом, носите маску при болезни и в местах скопления людей, проветривайте помещения, делайте прививки по календарю. При симптомах оставайтесь дома и вызывайте врача, не занимайтесь самолечением антибиотиками. Берите информацию только у Роспотребнадзора и Минздрава.</p></div></details>
+<div class="note">Тревожный чемоданчик на 72 часа: вода (3 литра на человека в день), консервы и сухари, аптечка и личные лекарства, документы и наличные, фонарь с батарейками, радиоприёмник, павербанк, тёплая одежда, спички и свисток.</div>
+</section>
+
+<section id="tuva">
+<h2>Особенности Республики Тыва</h2>
+<p class="lead">Безопасное поведение зависит от места, где человек живёт. Вот главные угрозы для Тывы и Кызыла.</p>
+<div class="cols">
+<div class="box"><h3>Землетрясения</h3>Тыва — сейсмоактивный регион, здесь были зафиксированы сильные землетрясения 2011–2012 годов. Знайте, где в доме безопасные места, и держите выход свободным.</div>
+<div class="box"><h3>Паводки</h3>Кызыл стоит на слиянии Бий-Хема и Каа-Хема, где начинается Улуг-Хем (Верхний Енисей). В половодье возможны подтопления: следите за сообщениями о подъёме воды.</div>
+<div class="box"><h3>Сильные морозы</h3>Климат резко континентальный. Зимой не выезжайте в степь без запаса топлива, тёплой одежды и связи, перед поездкой сообщите маршрут близким.</div>
+<div class="box"><h3>Степные и лесные пожары</h3>Лето жаркое и сухое. Не разводите огонь на ветру, полностью заливайте кострище водой, не бросайте окурки и стекло в траву.</div>
+</div>
+<div class="note">Узнайте у администрации и в территориальном управлении МЧС по Республике Тыва, где ближайшее укрытие и какие каналы оповещения используют в вашем районе.</div>
+</section>
+
+<section id="fire">
+<h2>Пожарная безопасность</h2>
+<p class="lead">Большинство пожаров начинается с бытовой мелочи. Дым опаснее огня: он отравляет за считаные минуты.</p>
+<div class="cols">
+<div class="box no"><h3>Нельзя</h3><ul>
+<li>Пользоваться лифтом при пожаре</li>
+<li>Оставлять включённые приборы без присмотра</li>
+<li>Тушить водой электроприборы под током и горящее масло</li>
+<li>Прятаться в шкафу или под кроватью</li>
+</ul></div>
+<div class="box ok"><h3>Нужно</h3><ul>
+<li>Сразу звонить 101 или 112</li>
+<li>Выходить, пригнувшись, дыша через мокрую ткань</li>
+<li>Закрывать за собой дверь, чтобы замедлить огонь</li>
+<li>Знать два пути эвакуации и место сбора</li>
+</ul></div>
+</div>
+<div class="note">Загорелась одежда? Остановитесь, лягте и катайтесь по земле, закрыв лицо руками. Бежать нельзя: ветер раздувает огонь.</div>
+</section>
+
+<section id="med">
+<h2>Первая помощь</h2>
+<p class="lead">До приезда скорой помощь оказывает тот, кто рядом. Раскройте карточку, чтобы увидеть порядок действий.</p>
+<details open><summary>Человек без сознания и не дышит</summary><div>
+<ol class="steps">
+<li><b>Оцените безопасность</b>Убедитесь, что вам и пострадавшему ничего не угрожает.</li>
+<li><b>Проверьте дыхание</b>Запрокиньте голову, 10 секунд смотрите, слушайте, чувствуйте дыхание.</li>
+<li><b>Вызовите 112</b>Попросите кого-то принести дефибриллятор, если он есть поблизости.</li>
+<li><b>Начните реанимацию</b>30 надавливаний в центр грудной клетки (глубина 5–6 см, темп 100–120 в минуту), затем 2 вдоха. Продолжайте до приезда скорой.</li>
+</ol></div></details>
+<details><summary>Сильное кровотечение</summary><div>
+Прижмите рану чистой тканью и держите. Если кровь бьёт струёй, выше раны наложите жгут и запишите время. Не держите жгут дольше часа. Поднимите повреждённую конечность и вызовите 103.</div></details>
+<details><summary>Ожог</summary><div>
+Охлаждайте проточной прохладной водой 10–20 минут. Не прокалывайте пузыри, не мажьте маслом, кремом и не лейте лёд. Накройте чистой сухой повязкой. При большой площади или ожоге лица вызывайте скорую.</div></details>
+<details><summary>Подавился</summary><div>
+Если человек кашляет, пусть кашляет. Если не может ни дышать, ни говорить: 5 резких ударов ладонью между лопаток, затем 5 толчков в живот (приём Геймлиха). Чередуйте до освобождения дыхательных путей.</div></details>
+<details><summary>Перелом</summary><div>
+Обездвижьте повреждённое место шиной из подручных предметов, захватив соседние суставы. Приложите холод через ткань. Не пытайтесь вправлять кость. Вызовите 103.</div></details>
+</section>
+
+<section id="net">
+<h2>Безопасность в интернете</h2>
+<p class="lead">Мошенники охотятся не за техникой, а за вашим доверием. Три привычки закрывают большинство угроз.</p>
+<div class="cols">
+<div class="box"><h3>Пароли и коды</h3>Длинный уникальный пароль для каждого сервиса и двухфакторная защита. Код из SMS не сообщайте никому, даже «сотруднику банка».</div>
+<div class="box"><h3>Ссылки и вложения</h3>Проверяйте адрес сайта до перехода. Срочность, выигрыш и «ваш аккаунт заблокирован» — признаки обмана.</div>
+<div class="box"><h3>Личные данные</h3>Не публикуйте адрес, документы и геометки. Закрывайте профили и проверяйте, кто может писать вам.</div>
+</div>
+</section>
+
+<section id="quiz">
+<div class="quiz">
+<h2 style="font-size:24px;margin-bottom:6px;color:#fff">Проверь себя</h2>
+<p style="margin:0 0 18px;color:#B9C6CD">Десять вопросов по материалам сайта.</p>
+<div id="qbox"></div>
+</div>
+</section>
+
+<section id="card">
+<h2>Памятка «Если случилась беда»</h2>
+<p class="lead">Сохраните или распечатайте (на компьютере Ctrl+P): версия для печати без лишнего.</p>
+<div class="cols">
+<div class="box no"><h3>Всегда</h3><ul><li>Сохраняйте спокойствие, думайте до действия</li><li>Звоните 112</li><li>Помогайте детям, пожилым и раненым</li></ul></div>
+<div class="box no"><h3>Пожар</h3><ul><li>101 или 112</li><li>Ниже дыма, дверь закрыть</li><li>Лифт не использовать</li></ul></div>
+<div class="box no"><h3>Землетрясение</h3><ul><li>Под стол или в дверной проём</li><li>Не бежать по лестнице во время толчков</li><li>Потом выйти на открытое место</li></ul></div>
+<div class="box no"><h3>Наводнение</h3><ul><li>Отключить свет и газ</li><li>Наверх или на возвышенность</li><li>Не входить в воду</li></ul></div>
+<div class="box no"><h3>Радиация</h3><ul><li>В убежище или подвал</li><li>Окна и щели закрыть</li><li>Йод только по команде властей</li></ul></div>
+<div class="box ok"><h3>Первая помощь</h3><ul><li>103</li><li>Нет дыхания: 30 надавливаний и 2 вдоха</li><li>Кровь: давящая повязка или жгут</li></ul></div>
+</div>
+</section>
+
+<section id="src">
+<h2>Заключение и источники</h2>
+<p class="lead">Основные правила просты: получить информацию, укрыться или уйти из опасной зоны, оказать помощь и звонить 112. Знание этих шагов заранее экономит самые дорогие минуты.</p>
+<ul>
+<li>МЧС России — mchs.gov.ru</li>
+<li>Роспотребнадзор — rospotrebnadzor.ru</li>
+<li>Министерство здравоохранения РФ — minzdrav.gov.ru</li>
+<li>Официальный интернет-портал правовой информации — publication.pravo.gov.ru</li>
+<li>Учебник «Основы безопасности и защиты Родины» для школьных классов</li>
+</ul>
+</section>
+
+<footer>
+<b>Дежит Денис Мартович</b>
+<small>Автор проекта по дисциплине «Основы безопасности жизнедеятельности»</small>
+</footer>
+
+<script>
+(function(){
+var tabs=document.querySelectorAll('#tabs button');
+tabs.forEach(function(b){b.addEventListener('click',function(){
+tabs.forEach(function(x){x.setAttribute('aria-selected',x===b);document.getElementById(x.dataset.p).hidden=x!==b;});
+});});
+var Q=[
+['Какой номер единый для вызова всех экстренных служб?',['101','112','103'],1,'112 работает по всей России и бесплатен.'],
+['Что делать при запахе газа в квартире?',['Включить свет и проверить плиту','Открыть окна, выйти и звонить 104','Закурить, чтобы понять, где утечка'],1,'Любая искра опасна: звоните уже с улицы.'],
+['Сколько надавливаний на грудную клетку делают перед двумя вдохами?',['10','15','30'],2,'Схема реанимации: 30 надавливаний и 2 вдоха.'],
+['Чем охлаждать ожог?',['Льдом','Проточной прохладной водой','Маслом'],1,'Вода 10–20 минут. Лёд и масло вредят коже.'],
+['Вам пришёл код из SMS, и «сотрудник банка» просит назвать его. Ваши действия?',['Назвать, он же из банка','Не называть и завершить разговор','Назвать только половину'],1,'Код нельзя сообщать никому.'],
+['Что нужно сделать при сигнале «Внимание всем!»?',['Выйти на улицу посмотреть','Включить телевизор или радио и слушать сообщение','Дождаться звонка от соседей'],1,'Сигнал означает: срочно получите официальную информацию.'],
+['Какой слой быстрой воды уже способен сбить человека с ног?',['Около 15 см','Около 50 см','Около 1 м'],0,'Не заходите в поток: опаснее, чем кажется.'],
+['Как спасаться от смерча, если вы в машине?',['Ехать быстрее смерча','Бросить машину, лечь в овраг и закрыть голову','Спрятаться под мостом'],1,'Машину смерч подбрасывает, а овраг защищает лучше.'],
+['Как долго допустимо держать кровоостанавливающий жгут?',['Не более часа, записав время','До приезда врача любой срок','10 минут'],0,'Время наложения нужно записать и сообщить врачу.'],
+['Какой закон определяет защиту населения от ЧС природного и техногенного характера?',['№ 68-ФЗ','№ 28-ФЗ','№ 69-ФЗ'],0,'68-ФЗ посвящён ЧС. 28-ФЗ о ГО, 69-ФЗ о пожарной безопасности.']
+];
+var i=0,score=0,box=document.getElementById('qbox');
+function show(){
+if(i>=Q.length){var t=score===Q.length?'Отличный результат: вы готовы к любой ситуации.':score>=6?'Хорошо. Перечитайте разделы, где были ошибки.':'Стоит повторить материал и попробовать ещё раз.';
+box.innerHTML='<h3>Результат: '+score+' из '+Q.length+'</h3><p>'+t+'</p>';
+var b=document.createElement('button');b.className='next';b.textContent='Пройти заново';b.onclick=function(){i=0;score=0;show();};box.appendChild(b);return;}
+var q=Q[i];box.innerHTML='<h3>'+(i+1)+'/'+Q.length+'. '+q[0]+'</h3>';
+q[1].forEach(function(o,k){var b=document.createElement('button');b.className='opt';b.textContent=o;
+b.onclick=function(){var all=box.querySelectorAll('.opt');all.forEach(function(x,n){x.disabled=true;if(n===q[2])x.classList.add('good');});
+if(k===q[2]){score++;}else{b.classList.add('bad');}
+var m=document.createElement('div');m.className='meta';m.textContent=(k===q[2]?'Верно. ':'Неверно. ')+q[3];box.appendChild(m);
+var n=document.createElement('button');n.className='next';n.textContent=i<Q.length-1?'Дальше':'Показать результат';n.onclick=function(){i++;show();};box.appendChild(n);};
+box.appendChild(b);});
+}
+show();
+})();
+</script>
+</body>
+</html>
